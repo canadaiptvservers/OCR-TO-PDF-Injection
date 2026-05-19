@@ -1,0 +1,1872 @@
+--- OCR Started ---
+
+--- Page 1 ---
+Dd)>>
+Y>
+7e édition
+Cours Santé et sécurité
+générale sur les chantiers
+de construction
+GUIDE DU FORMATEUR
+asp
+construction
+posociatiant partairsécurté du travai
+Y>>
+du secteur de la construction
+
+--- Page 2 ---
+Cours
+Collaborateurs ancienne édition
+et collaborateurs externes
+Santé et sécurité générale
+Pierre Abran
+Karine Lafontaine
+sur les chantiers de construction
+Valérie Bell
+Caroline Lavoie
+Steeve Babb
+Leslie Macdonald
+7e édition
+Luc Bertrand
+Karen McGrath
+Roland Boivin
+Sylvain Messier
+LASP Construction tient à remercier tous ceux et celles
+Hélène Camirand
+Karin Montin
+qui ont contribué à la réalisation de ce document.
+Alain Daoust
+Pascal Poisson
+Régis Décoste
+Nathalie Rondeau
+Coordination du projet et rédaction
+Serge Douville
+Michel Rouleau
+Cassie Baril , directrice services administratifs
+Hayet Djebbour
+Hélène Simard
+Rédaction, recherche et révision linguistique
+Marc Dupont
+Linda Gosselin; conseillère en communication
+Dans le présent document, I'emploi du genre masculin n'a été
+Conception graphique
+privilégié que dans le but d'alléger le texte et d'en faciliter la
+Locas,
+graphiste
+compréhension: Le féminin peut tout autant s'appliquer:
+Recherche documentaire
+Le contenu s'inspire de la législation en vigueur au moment
+Lucie Brunet, documentaliste
+de l'impression du texte. Ilen vulgarise certains aspects , mais il
+n'a aucune valeur juridique et ne remplace pas les documents
+Collaborateurs internes
+de références officiels .
+Marie-Josée Aubert, conseillère en prévention
+À titre dinformation, la mention (CSTC, art.) fait référence au
+Charles Blais , conseiller en prévention
+Code de sécurité pour les travaux de construction (S-2.1, r. 4).
+Marc Côté, conseiller en prévention
+La mention (LSST art.) fait référence à la Loi sur la santé et la
+Isabelle Dugré, conseillère en prévention
+sécurité du travail (chapitre S-2.1).
+Jean Houde, conseiller en prévention
+La mention (RSST, art.) fait référence au Règlement sur la
+Louise Lessard , conseillère en prévention
+santé et la sécurité du travail (S-2.1, r. 13).
+Marco Rancourt, conseiller en prévention
+La conversion des unités de mesure du système métrique en
+Bernard Teasdale, conseiller en prévention
+unités équivalentes du système impérial est approximative et
+Marie-Ève Thériault, conseillère en prévention
+apparaît entre parenthèses.
+Sous la direction générale de Madame Sylvie LHeureux.
+La Loi sur le droit dauteur (Loi) établit un cadre juridique pour
+protection des droits des auteurs.
+Celle-ci prévoit la portée
+de la protection, les règles de propriété et les sanctions en cas
+de non-respect.
+ASP Construction
+Toute reproduction totale ou partielle des documents de /'ASP
+Construction (documents, textes , photos, vidéos, PowerPoint)
+7905, boul. Louis-H.-Lafontaine; bureau 301
+sous quelques formes que ce soit, sans autorisation écrite de
+Anjou (Québec) HIK 4E4
+lauteur; est formellement interdite par la Loi.
+Téléphone
+(514) 355-6190
+800 361-2061
+Imprimé au Canada
+Site Web
+https:Ilwww.asp-construction. org
+ISBN 978-2-89487-119-5 (7e édition, 2019) (version imprimée)
+ISBN 978-2-89487-120-1
+édition, 2019) (PDF)
+ISBN 2-89487-011-6 (5 édition, 1999)
+Dépôt légal
+Bibliothèque et Archives nationales du
+Québec, 2019
+Dépôt légal
+Bibliothèque et Archives Canada, 2019
+Tous droits réservés à l'ASP Construction,
+2019
+Gaby
+
+--- Page 3 ---
+Avant-propos
+Au cours de votre carrière, vous suivrez des formations, participerez à des activités de perfectionnement,
+échangerez vos expériences et tout ça, dans le but de parfaire vos connaissances et vos compétences. Le
+cours Santé et sécurité générale sur les chantiers de construction est l'une des étapes dans votre chemine-
+ment professionnel.
+Lobjectif de ce cours est de vous faire connaître les fondements de la prévention dans l'industrie de la
+construction et de vous permettre d'intégrer les diverses notions de santé et de sécurité du travail à votre
+quotidien. Ces connaissances vous permettront d'identifier les risques et les dangers dans votre milieu
+de travail ,
+de prendre les moyens nécessaires pour les éliminer pour ainsi exercer votre travail en toute
+sécurité.
+Bien que des lois et des règlements encadrent le secteur de la construction; cela ne suffit pas à prévenir
+tous les accidents du travail. Une participation active de tous les intervenants permettra de diminuer
+voire éliminer les accidents et les maladies professionnelles sur les chantiers .
+Susciter des questionnements
+entamer des réflexions , amorcer des discussions, favoriser le partage des
+bonnes pratiques, encourager des comportements sécuritaires , voilà ce qu'est la prévention
+Le contenu du cours Santé et sécurité générale sur les chantiers de construction est adapté à la réalité
+actuelle du milieu de la construction et accorde une place importante à la qualité des apprentissages et
+auX
+échanges entre les participants
+Il ne faut pas perdre de vue qu'à la fin dune journée de travail
+ce sont nos actes qui sauvent des vies.
+et non nos paroles
+Jean-Pierre Brun
+4L 4
+La directrice générale,
+Sylvie L'Heureux, ing.
+
+--- Page 4 ---
+Organisation du cours SSGCC
+Module
+Introduction aux principes de la prévention
+Module 2
+Chantiers
+réglementation et encadrement
+Module 3
+Prévention des troubles musculo-squelettiques
+Module 4
+Agresseurs physiques
+Module 5
+Électricité
+Module 6
+Cadenassage
+Module 7
+Outillage particulier
+choix d'outils
+Module 8
+Machinerie lourde
+Module 9
+Contaminants chimiques
+l'exposition
+Module 10
+Contaminants particuliers
+Module 11
+Contaminants
+contrôle de l'exposition et protection
+Module 12
+SIMDUT 2015
+Module 13
+SIMDUT 2015
+Module 14
+Prévention des chutes
+Module 15
+Échafaudages
+Module 16
+Appareils de levage de charge
+Module 17
+Appareils de levage de travailleurs
+Module 18
+Travail en espace clos
+Module 19
+Travaux de creusement
+Examen final
+Cours Santé et sécurité générale sur les chantiers de construction
+ASP Construction
+7e édition
+
+--- Page 5 ---
+OBJECTIFS GÉNÉRAUX
+Orienter les apprenants aux
+Table des matières
+caractéristiques du cours SSGCC
+Introduction aux principes
+de la prévention
+Module 1
+Introduction aux principes de la prévention
+OBJECTIFS SPÉCIFIQUES
+Module 2
+Chantiers : réglementation et encadrement
+17
+Comprendre les modalités et
+Module 3
+Prévention des troubles musculo-squelettiques
+29
+le déroulement du cours SSGCC
+Introduction
+Distinguer les concepts généraux utilisés en santé
+Module 4
+Agresseurs physiques
+41
+et sécurité du travail sur les chantiers au Québec
+aux principes
+Se rappeler les facteurs à lorigine des accidents
+Module 5
+Électricité
+59
+de la prévention
+Module 6
+Cadenassage
+73
+Module 7
+Outillage particulier
+choix d'outils
+83
+Module 8
+Machinerie lourde
+97
+Module 9
+Contaminants chimiques
+Fexposition
+111
+Module 10
+Contaminants particuliers
+123
+Module 11
+Contaminants
+contrôle de l'exposition et protection
+137
+Module 12
+SIMDUT 2015
+151
+Module 13
+SIMDUT 2015
+167
+Contenu
+Module 14
+Prévention des chutes
+183
+Module 15
+Échafaudages
+195
+Module 16
+Appareils de levage de charge
+211
+Module 17
+Appareils de levage de travailleurs
+225
+Module 18
+Travail en espace clos
+237
+Le cours SSGCC p. 6
+Module 19
+Travaux de creusement
+249
+LASP Construction  p. 6
+261
+Modalités de réussite du cours SSGCC p. 7
+Bibliographie
+Chantiers de construction
+p. 8
+ANNEXE - Extrait de la Loi sur la santé et la sécurité du travail
+269
+Lésions professionnelles   p. 9
+Prévention
+p. 11
+Santé psychologique au travail   p. 13
+Table des matières
+1
+
+--- Page 6 ---
+Le
+Santé et sécurité
+LASP Construction
+Modalités de réussite du
+L'apprenant   reçoit son résultat (Échec ou Réussite)
+par
+cours
+courriel.
+générale
+les chantiers
+L'Association   paritaire
+pour   la
+santé
+cours SSGCC
+Réussite,
+une   attestation   provisoire
+qui
+est  valide 12 semaines suivant le
+cours
+L'attestation
+et la
+sécurité
+du
+travail
+du
+secteur
+de construction
+de
+la
+construction,
+mieux
+connue
+Pour réussir le cours SSGCC et obtenir son attestation
+provisoire  peut être utilisée pour faire une demande
+souS   le
+nom
+de
+ASP
+Construction,
+(carte) de /'ASP Construction, l'apprenant doit atteindre
+de certificat de compétences et elle est valide sur les
+asp
+chantiers de construction du Québec.
+Le cours Santé et sécurité générale sur les chantiers de
+construction
+est un
+organisme
+à but non lucratif.
+ces 2 exigences
+construction (SSGCC) comprend 19 modules et un examen
+Fondée en 1985 en vertu de la Loi sur
+Être activement présent aux 19 modules
+LASP
+Construction
+transmet
+carte
+officielle
+final. La durée de chacun des modules est 1h30. La durée
+la santé et la sécurité du travail, elle a
+pour mission de
+l'apprenant dans un délai de 12 semaines
+totale du cours est de 30 heures.
+fournir aux employeurs et aux travailleurs du secteur de la
+Réussir |'examen final.
+Si Échec, il a droit à 2 reprises d'examen:.
+Il a
+an à
+construction, des services de formation, d'information
+Important : L'apprenant peut se présenter à l'examen final
+Le cours SSGCC est un préalable pour l'obtention dun
+de conseil
+matière de santé et de
+seulement lorsqu'il a suivi les 19 modules au préalable.
+compter de la date du début de son cours pour s'en
+certificat
+de
+compétence
+autorisant
+son
+détenteur
+de recherche et
+en
+prévaloir.
+sécurité du travail dans le but d'éliminer les accidents et les
+Si un apprenant s'absente à un ou des modules,
+il a
+an à
+travailler sur un chantier de construction.
+maladies professionnelles sur les chantiers de construction
+compter de la date du début de son cours pour reprendre
+Tel que stipulé dans le Code de sécurité pour les travaux de
+Retombées de la formation
+le ou les modules manqués et |'examen final.
+construction, I'employeur doit s'assurer que le personnel de
+LASP Construction a pour vision
+Des travailleurs formés sont davantage susceptibles de
+la direction et de la surveillance travaillant principalement
+1 Participer activement
+reconnaître les situations dangereuses, de proposer des
+et habituellement sur un chantier de construction ainsi que
+UNE RÉFÉRENCE
+moyens pour les corriger et d'adopter des comportements
+les travailleurs oeuvrant sur un chantier de construction,
+SOLIDE EN PRÉVENTION:
+Écoute active
+sécuritaires pour réaliser leur tâche
+aient réussi le
+cours Santé et sécurité générale
+sur les
+UNE ÉQUIPE ET DES SERVICES
+L'apprenant
+écoute
+avec
+attention
+les
+explications
+Des gestionnaires formés sont plus aptes
+à développer
+chantiers de construction, et détiennent une attestation
+DYNAMIQUES, SPÉCIALISÉS
+données par le formateur.
+une vision plus sécuritaire en matière de planification et de
+décernée par la Commission ou par un
+organisme reconnu
+ET ACCESSIBLES.
+Discussions et échanges
+gestion des travaux, des tâches et des employés.
+par elle (CSTC; at 24.2-i).
+Les interventions de l'apprenant se font au moment
+Lindustrie
+de la construction
+est
+un
+milieu
+risques
+Le
+cours SSGCC
+est donc obligatoire pour quiconque
+TOUS ENSEMBLE
+approprié ou à la demande du formateur et se déroulent
+élevés et les accidents qui surviennent lors de certains
+veut travailler sur un chantier de construction
+à titre de
+POUR LINDUSTRIE DE
+selon les règles élémentaires de civilité.
+travaux sont souvent très graves.
+Il en va de même pour
+travailleur ou de gestionnaire:.
+LA CONSTRUCTION !
+Les
+échanges et les discussions sont toujours directement
+les atteintes à la santé sauf que, dans ce cas, on ne peut
+liés au sujet traité
+généralement les constater que plusieurs années plus tard.
+Objectifs du cours SSGCC
+Questions et réponses
+Les accidents du travail et les maladies professionnelles
+Développer
+chez   l'apprenant
+des
+connaissances
+lui
+coûtent cher. Sur le plan humain dabord, puisque les
+permettant didentifier les risques et les dangers dans
+Le
+conseil   d'administration
+de V'ASP
+Construction
+est
+L'apprenant pose des questions directement liées avec le
+travailleurs sont atteints dans leur intégrité physique et
+son milieu de travail et les mesures sécuritaires à prendre
+composé d'un nombre égal de représentants pour la partie
+sujet abordé.
+psychique avec toutes les conséquences que cela entraîne
+pour les éliminer ou les contrôler.
+patronale et pour la partie syndicale.
+L'apprenant répond adéquatement aux questions posées
+dans   leur   vie   personnelle;   professionnelle;   familiale et
+Permettre aux apprenants de rencontrer |'exigence
+Les principales activités de /'ASP Construction sont
+par le formateur.
+sociale.
+prévue à l'article 2.4.2.-i du Code de sécurité pour les
+Sensibiliser les employeurs et les travailleurs à l'impor-
+Lapprenant   complète
+les
+activités
+et
+les
+activités
+Sur le plan économique, les accidents peuvent aussi
+travaux de construction.
+tance de la prévention.
+d'apprentissage
+entraîner des conséquences néfastes. En effet, les accidents
+Proposer
+des
+mesures
+de   prévention
+efficaces
+afin
+du
+travail
+les   maladies   professionnelles
+entraînent
+d'améliorer les conditions de santé et de sécurité sur les
+2 Examen final
+souvent des heures d'absence, des pertes de temps, des
+CNESST
+chantiers .
+L'examen final permet d'évaluer les connaissances acquises
+retards
+de production,  des   problèmes  de relations  de
+lors du cours SSGCC
+travail ,   des tâches administratives   supplémentaires,   des
+Donner de la formation sur les chantiers de construction.
+majorations de primes
+à la CNESST, etc.
+Il en découle
+Élaborer
+des   documents
+de   prévention
+propres
+aux
+La note de passage est de 60 %. L'apprenant doit réussir
+souvent un accroissement des frais de production et une
+ASP Construction
+activités de l'industrie de la construction, notamment le
+plus de 12 questions sur 20 pour réussir.
+diminution du caractère concurrentiel de l'entreprise.
+cours SSGCC
+L'examen est composé de 20 questions à choix multiples ,
+La prévention est la solution privilégiée pour réduire ces
+vrai ou faux, choix d'image et association de mots.
+coûts, c'est-à-dire |'ensemble des mesures prises dans le
+Organisme reconnu
+Lexamen est d'une durée de 1h15.
+but déviter les accidents du travail et les maladies profes-
+Le Manuel de l'apprenant et le Code de sécurité pour les
+sionnelles sur les chantiers .
+travaux de construction sont permis lors de l'examen.
+La formation et |'information constituent des outils privi-
+Formateur accrédité
+L'apprenant qui réussit plus de 12 questions sur 20 obtien-
+légiés afin de prévenir les accidents du travail, les blessures
+dra le résultat < Réussi v Alors que l'apprenant qui réussit
+et les maladies professionnelles
+11 questions et moins obtiendra le résultat < Échecv_
+Apprenant
+Module 1
+Introduction aux principes de la prévention
+reçoit
+sur
+
+--- Page 7 ---
+Chantiers de construction
+Lésions professionnelles
+Une lésion professionnelle est une blessure ou une maladie qui survient par le fait ou à l'occasion dun accident du tra-
+Définition de chantier
+vail, ou d'une maladie professionnelle; y compris la récidive, la rechute ou l'aggravation (LATMP , art 2).
+Un chantier de construction est un lieu où s'effectuent
+Une maladie professionnelle est contractée par le fait ou à l'occasion du travail et qui est caractéristique de ce travail ou
+des
+travaux
+de   fondation,
+d'érection,
+d'entretien,
+de
+reliée directement aux risques particuliers de ce travail (LATMP. at 2).
+rénovation; de réparation; de modification oude démolition
+Fig
+Chantier résidentiel
+bâtiments
+d'ouvrages de génie civil exécutés sur les
+Un accident de travail est un événement imprévu et soudain attribuable à toute cause, survenant à une personne par le fait
+de
+ou
+lieux mêmes du chantier ou à pied d'œuvre
+y compris
+ou à l'occasion de son travail et qui entraîne pour elle une lésion professionnelle (LATMP at 2)
+les travaux préalables d'aménagement de sol et d'autres
+travaux déterminés par règlement (LSST' , art 1).
+Quelques statistiques
+Accidents et maladies professionnelles
+Les chantiers de construction sont des lieux de travail
+Masse salariale; 2008-20171
+Le
+graphique
+représente
+le
+total
+des
+présentant des caractéristiques propres, différentes de
+accidents
+et
+des
+maladies
+professionnelles
+10 00o
+celles des établissements
+comparé
+à lévolution de la
+masse   salariale
+9 00o
+Ils se caractérisent par
+pendant les 10 dernières années.
+Même avec
+des activités très diverses, temporaires et évolutives
+une
+augmentation   significative
+de la
+masse
+8 000
+des activités effectuées simultanément, avec des
+Fig . 2 Chantier commercial
+salariale, on constate une baisse du nombre de
+de danger
+lésions professionnelles depuis les 10 dernières
+7 000
+interactions, sources supplémentaires
+années
+ne
+fait
+maintenant
+plus
+aucun
+6 000
+la présence sur un même lieu de travail de travailleurs
+doute
+la mise
+en place de méthodes et
+et de
+'employeurs de diverses spécialités de l'industrie de
+d'approches sécuritaires a contribué à diminuer
+5 000
+la construction et ayant des formations différentes.
+le nombre de lésions professionnelles et surtout,
+2008
+2009
+2010
+2011
+2012
+2013
+2014
+2015
+2016
+2017
+est donc important d'établir des mesures de prévention
+préserver la santé et la sécurité des travailleurs
+Accidents et maladies professionnelles
+Masse salariale (millions $)
+et des obligations particulières à ces lieux.
+et
+améliorer
+les
+conditions
+de
+travail
+Graphique
+Toutefois en 2017, les statistiques démontrent
+On trouve différents types de chantier
+une
+augmentation
+du
+nombre
+de
+lésions
+résidentiel , comme la construction de maisons unifa-
+Fig 3 Chantier institutionnel 
+professionnelles .
+maintenir nos actions
+Évolution des décès, 2008-20171
+miliales (fig. 1).
+afin de fournir au milieu de la construction les
+70
+commercial , telle |'érection d'un restaurant ou d'un
+outils et les ressources nécessaires pour rendre
+60
+bâtiment (fig. 2).
+les chantiers plus sécuritaires.
+50
+institutionnel,
+par  exemple,
+hôpitaux,
+écoles où
+Le graphique 2 montre |'évolution des décès
+peuvent s'effectuer des travaux de rénovation ou de
+par accident et par maladie professionnelle au
+40
+construction (fig. 3) .
+Fig. 4 Chantier industriel
+cours des 10 dernières années. Ilest à noter que
+30
+la grande majorité des décès suite à une maladie
+20
+industriel , telle la réalisation de travaux d'entretien
+professionnelle sont des cas d'amiantose.
+(fig. 4)
+10
+routier et travaux de génie, comme la construction
+ou la réfection de routes, les grands barrages (fig. 5).
+2008
+2009
+2010
+2011
+2012
+2013
+2014
+2015
+2016
+2017
+Mais peu importe leur type, ce sont des milieux où les
+Décès par accident
+Décès par maladie professionnelle
+Total
+accidents du travail et les lésions professionnelles  sont
+Graphique 2
+encore trop nombreux; doù l'importance de la prévention.
+Fig 5 Chantier routier et travaux de génie
+Quelques manchettes de Yactualité
+Un travailleur est écrasé alors qu'une paroi de la tranchée s'effondre et |'ensevelit.
+ACTIVITÉ
+Est-ce un chantier de construction ?
+Un travailleur est blessé grièvement lors de la chute dune section de coffrage qu'il réparait.
+S'agit-il dun chantier de construction au sens légal, pour les situations suivantes
+Oui ou non
+Un charpentier-menuisier décède à la suite d'une chute de 6,5 m (21,33 pi).
+Une explosion spectaculaire survient alors que des travaux d'oxycoupage sont effectués à
+a) Rénovation dune salle de bain dans un édifice gouvernemental
+proximité d'un réservoir de méthanol.
+b) Agrandissement d'une maison unifamiliale
+[
+Construction de maisons préfabriquées en usine
+'LATMP
+Loi sur les accidents du travail et les maladies professionnelles
+d) Installation de tourbe sur un terrain de soccer
+CNESST Appendice statistique. Québec
+CNESST (Années 2008
+2017).
+Introduction aux principes de la prévention
+Module
+que
+faut
+petit
+
+--- Page 8 ---
+Accidents du travail
+Faire une chute de niveau différent
+10 % .
+Prévention
+Danger et risque
+Entrer en contact avec de |'électricité
+de la chaleur ou
+Dans l'industrie de la construction, au cours des dernières
+du froid
+données non disponibles.
+Les accidents
+du   travail   surviennent  dans
+une
+organi-
+Danger
+années, on observe
+ces principaux types d'accident du
+Faire des efforts excessifs qui provoquent des déchirures
+sation;   lorsqu'un individu   accomplit
+une  tâche,
+un
+Dans le contexte de la santé et de la sécurité du travail , un
+travail
+musculaires ou des hernies en soulevant; en tirant ou en
+moment, dans un lieu, avec un équipement, des produits
+danger est une source potentielle de dommage; de préju-
+Être frappé par un ou des objets qui tombent ou se
+poussant des objets
+14,7 %
+et du matériel.
+dice, d'effet nocif à l'égard d'une personne; dans certaines
+déplacent
+15 %.
+Faire un faux mouvement (volontaire ou involontaire) à
+conditions, dans le milieu de travail.
+Glisser ou trébucher (chute de même niveau)
+6,5 %
+la suite d'une perte d'équilibre, d'une surprise; d'une
+La planification sécuritaire du travail
+On peut assimiler le danger à la présence dune situation
+Se frotter ou s'écorcher à des objets durs ou aigus
+6 %
+peur ou d'un bruit
+15 % 
+La planification sécuritaire du travail nécessite l'apport de
+susceptible d'entraîner un accident; une blessure ou une
+Se heurter à un objet
+6 %
+chacun. La prévention devient une responsabilité partagée
+lésion professionnelle
+Être pris, coincé ou écrasé (dans, sous, entre)
+6 % .
+Les parties du corps les plus
+et la mise en commun des connaissances et des compé-
+tences des travailleurs et des employeurs contribuent à
+Risque
+touchées sont le dos, les mains;
+rendre les milieux de travail sécuritaires. L'employeur doit
+Le risque est la probabilité qu'une personne subisse un
+les doigts ainsi que les jambes.
+analyser les situations de travail en dénombrant les sources
+préjudice ou des effets nocifs pour sa santé
+sa sécurité
+de dangers et les risques de lésions chez les travailleurs
+et son intégrité physique en cas d'exposition au danger' .
+L'employeur   doit   viser   l'élimination
+des  risques et des
+EXEMPLES DE LÉSIONS PROFESSIONNELLES
+dangers
+à la source ainsi que la sécurité et l'intégrité
+physique des travailleurs conformément; à l'objet de la Loi
+Lésions
+Causes
+Se référer aux modules
+sur la santé et la sécurité du travail que nous verrons dans
+professionnelles
+le prochain module.
+Amiantose
+Fibres damiante
+Module 10 Contaminants particuliers
+La prévention a contribué
+Module
+Outillage particulier : choix d'outils; Module 10 Contaminants particuliers
+à réduire les accidents
+Asphyxie
+Monoxyde de carbone
+Module 12 SIMDUT 2015
+1 Module 19 Travaux de creusement
+du travail au fil des ans.
+Travail à chaud
+Module 4 Agresseurs physiques, Module 6 Cadenassage
+Brûlure
+Fuite dune conduite de fluide
+Module 10 Contaminants particuliers
+Contaminants chimiques
+Coup de chaleur
+Température élevée
+Module 4 Agresseurs physiques
+DANGER
+Frappé par un matériau de construction
+Module 7 Outillage particulier : choix d'outils; Module 8 : Machinerie lourde
+Ecchymose ou contu-
+Frappé par un outil à main
+Module 14 Prévention des chutes , Module 15 Échafaudages
+sion
+Chute de même niveau
+Module 16 Appareils de levage de charge; Module 17 Appareils de levage des travailleurs
+Est-il possible d'éliminer
+Équipements électriques sous tension
+Module 5 Électricité, Module 6 Cadenassage;
+le
+à la source ?
+Outils électriques
+Module
+Outillage particulier : choix d'outils, Module 14 Prévention des chutes;
+Électrocution
+Lignes électriques
+Module 15 Échafaudages; Module 17 Appareils de levage des travailleurs;
+ouI
+NON
+Contact de matériaux avec |'électricité
+Module 19 Travaux de creusement
+Entorse lombaire
+Mauvaise posture
+Module 3 Prévention des troubles musculo-squelettiques
+Le travail se fait de façon
+Existe-t-ilune
+protection
+Effort excessif
+sécuritaire
+collective appropriée ?
+Module 8 Machinerie lourde; Module 14 Prévention des chutes
+ex:
+choisir un autre outil
+ex
+isoler la zone de travail
+Fracture de cheville
+Glisser , trébucher, tomber
+Module 15 Échafaudages; Module 17 Appareils de levage des travailleurs
+ouI
+NON
+Module 19 Travaux de creusement
+Contaminants (solvants; bactéries;
+Module 9 Contaminants chimiques
+V'exposition; Module 10 Contaminants particuliers
+Intoxication
+moisissures , gaz, fumées de soudure)
+Module 12 SIMDUT 2015
+1 Module 18 Travail en espace clos
+Le travail se fait de
+Recours à des équipements
+sécuritaire
+de protection individuelle
+Perte dun membre
+Coincement
+Module 6 Cadenassage; Module 19 Travaux de creusement
+ex
+bouchons/coquilles
+(amputation)
+Ensevelissement
+Module 2 Chantiers : réglementaion et encadrement; Module 7 Outillage particulier : choix
+Le danger est présent,mais on
+Plaie ouverte
+Coupure et perforation par outil
+d'outils
+en diminue Ies conséquences
+en cas daccident
+Silicose
+Poussières de silice
+Module 10 Contaminants particuliers
+Surdité
+Bruit
+Module 4 Agresseurs physiques; Module
+Outillage particulier : choix d'outils
+Syndrome de Raynaud
+Outils vibrants
+Module 3 Prévention des troubles musculo-squelettiques; Module 4 Agresseurs physiques
+1. Centre canadien d'hygiène et de sécurité au travail. Danger et risque. 2009. [En ligne]. http:JNww cchst caloshanswers hsprogramshhazard_risk_html. Page consultée
+Tendinite
+Mouvements répétitifs
+Module 3 Prévention des troubles musculo-squelettiques
+juin 2016
+10
+Introduction aux principes de la prévention
+Module
+11
+danger
+façon
+
+--- Page 9 ---
+Santé psychologique
+L'employeur doit prendre les moyens raisonnables pour
+Organisation du travail
+prévenir   le
+harcèlement   psychologique
+et,   lorsqu'une
+La sécurité du travail doit s'exercer le plus en amont pos-
+C'est pourquoi ; V'employeur doit s'assurer
+Iorganisa-
+au travail
+telle conduite est portée à sa connaissance, pour la faire
+sible des travaux, dès les premières phases de conception
+tion du travail est sécuritaire, que les travailleurs possèdent
+cesser.  Il doit notamment adopter et rendre disponible à
+du chantier et de sa mise en place
+Par la suite, elle doit
+les connaissances nécessaires pour exécuter leurs tâches
+La santé psychologique au travail est influencée par trois
+ses salariés une politique de prévention du harcèlement
+s'appliquer avant chaque phase des travaux, au début de
+conformément aux règles de prévention; que les lieux de
+grandes composantes
+psychologique
+et de traitement des   plaintes;  incluant
+chaque journée de travail et même avant chaque tâche:
+travail demeurent sains et sûrs, que les équipements sont
+entre autres
+un volet concernant les conduites qui se
+conformes aux normes, que les matériaux et les produits
+1.Les composantes associées au travail (autonomie, recon-
+manifestent par des paroles, des actes ou des gestes à
+Lobjectif est de toujours demeurer proactif en prévention
+utilisés ne portent pas atteinte à la santé et à la sécurité
+naissance; charge et exigences du travail, etc.).
+caractère sexuel.
+(Loi sur les normes du travail art 81.18 et at 81.19).
+afin d'intégrer les mesures de sécurité à l'organisation du
+2.Les   caractéristiques   individuelles   (personnalité,
+santé
+travail,
+aux équipements, aux machines, aux outils,
+aux
+des travailleurs
+physique,   histoire   personnelle,
+dimensions   affectives ,
+Stress
+produits , aux procédés et aux méthodes de travail afin de
+La situation de travail s'articule autour d'INDIVIDUS qui
+créer un environnement de travail sain et sûr pour la main -
+effectuent des TÂCHES à des MOMENTS donnés dans un
+compétences, etc.)
+Le stress en milieu de travail peut être acceptable ou jugé
+d'œuvre
+LIEU déterminé avec des ÉQUIPEMENTS, des MATÉRIAUX
+3.L'environnement social (amis, famille, communauté
+positif, par exemple lorsqu'un défi intéressant se présente
+déviations ou des
+et des PRODUITS , regroupés dans une ORGANISATION.
+etc.) 2
+Dans d'autres circonstances,
+peut être considéré nuisible,
+Un accident peut survenir lorsque des
+perturbations se produisent   dans
+un
+ou
+plusieurs   des
+comme lorsque des réactions négatives d'ordre physique,
+éléments qui constituent une situation de travail.
+Harcèlement psychologique
+psychologique, comportemental peuvent en résulter. Une
+Le harcèlement psychologique correspond à < une conduite
+situation de stress pouvant entraîner des problèmes de
+vexatoire se manifestant soit par des comportements , des
+santé mentale se produit lorsque les demandes liées au
+paroles, des actes ou des gestes répétés, qui sont hostiles
+travail excèdent les ressources ou les capacités de l'employé
+ou non désirés, laquelle porte atteinte
+à la dignité ou
+(par exemple, une charge de travail trop élevée sur une
+lintégrité psychologique ou physique du salarié et qui
+longue période).
+entraîne, pour celui-ci, un milieu de travail néfaste
+Pour
+Afin d'éviter le stress nocif et les autres conséquences
+S88an Sa7o
+plus de précision, le harcèlement psychologique comprend
+des   problèmes
+de santé
+mentale
+sur   les   travailleurs ,
+une telle conduite lorsqu'elle se manifeste par de telles
+Y'employeur
+doit   offrir
+un
+milieu
+de
+travail   psycho-
+paroles, de tels actes ou de tels gestes à caractère sexuel.
+logiquement
+sain
+et
+sécuritaire
+doit,
+notamment,
+Une
+seule
+conduite
+grave   peut
+aussi
+constituer
+du
+reconnaître le travail de ses employés, s'assurer que les
+harcèlement psychologique si elle porte une telle atteinte
+relations humaines sont de qualité, offrir un soutien social ,
+et produit un effet nocif continu pour le salarié.
+s'assurer que la
+de travail est raisonnable.
+Tout  salarié
+a droit
+un milieu de travail  exempt de
+harcèlement psychologique
+Conséquences et prévention des problèmes de santé mentale
+7uawadynb3
+DANGERS
+CONSÉQUEWCES SUR
+consÉquenCeS SuR
+827 Maunnmgg8
+Harcèlement
+INDWVHDU
+Corganisation
+psychologique
+Stress
+Absentersue
+Milieu de travail
+Problemes de consommathom
+Presentersme
+malsain
+(droques  alcoou)
+Accidents du travail
+Baisse de productivité
+Épuisement professtonnel
+Rouement de personney
+Depresshon
+PRÉVENTION
+offrir Un milieu de travail Sain
+Politique contre le harcèlement
+Programme daide aux employés
+Environnement de soutien et de reconnaissance
+Climat de respect au travail
+Mélançon; )
+La sante psychologique au travail
+ces pratiques simples au quotidien
+Prévention au travail. Vol. 26, no
+(été 2013) P 38-39
+httpJlpreventionautravail comreportages/64-la-sante-psychologique-au-travail-des-pratiques-simples-au-quotidien html. Page consultée le 10 juin 2016.
+Module 1
+13
+72
+Introduction aux principes deda préventfon
+que
+Tâche
+Individu
+1
+1
+charge
+1
+5
+
+--- Page 10 ---
+ACTIVITÉ
+1
+EN UN
+dapprentissage
+coup dœil
+9>
+Identifier les dangers;,
+1. Identifier les déficiences que vous remarquez dans la photo
+les risques et les causes
+ci-contre
+Nommer les risques ou les blessures possibles chez les travailleurs
+3. Ensuite; trouver les causes
+individu
+tâche
+moment
+lieu
+équipement
+matériau
+produit ~ organisation:
+Protéger la santé et lintégrité
+physique des travailleurs
+ERREURS
+RISQUES
+CaUSES
+Cours Santé et sécurité générale
+sur les chantiers de construction
+Module
+15
+14
+Introduction aux principes de Ja prévention
+
+--- Page 11 ---
+OBJECTIF GÉNÉRAL
+Se familiariser avec les obligations
+e
+de base et lorganisation requise pour
+le fonctionnement sécuritaire dun chantier
+7
+OBJECTIFS SPÉCIFIQUES
+Chantiers :
+Identifier les lois et les règlements applicables
+réglementation
+Se référer au Code de sécurité
+et encadrement
+Contenu
+Encadrement réglementaire   p. 18
+Programme de prévention   p. 20
+Intervenants sur un chantier
+de construction   p. 21
+Aménagement du chantier   p. 23
+Équipements de protection individuelle   p. 25
+16
+Introduction aux principes de la prévention
+Ultra
+
+--- Page 12 ---
+NOTICE
+6c
+naelerneek
+ACTIVITÉ 1
+Chercher dans le CSTC
+87ep/ESCABEAU
+Est-ce que les toilettes doivent être chauffées ?
+Règlement sur la santé et la sécurité
+S2eiFueuR;
+Encadrement réglementaire
+Consulter le Code de sécurité pour trouver la réponse;
+du travail
+Momial
+86 /
+244
+le Gouvernement du Québec a adopté la Loi sur
+Justifier votre réponse par un article;
+Adopté en 2001, le Règlement sur la santé et la sécurité
+En 1979,
+'sécurité du travail (LSST), qui vise l'élimination
+du travail (RSST) s'applique
+à tous les établissements du
+5 Stt/
+1,68 m
+la santé et la
+la santé
+la sécurité et
+Quebec. Il établit, entre autres,
+les normes concernant
+à la source des dangers pour
+Side rail material
+des travailleurs. Un extrait de la LSST
+Ia qualité de |'air, les contraintes thermiques,
+le bruit, la
+montants:
+Fintégrité physique
+ventilation, l'aménagement des lieux, les travaux à risque
+FIBREGLA
+est en annexe de ce manuel.
+particulier;   les
+équipements   de
+protection   individuelle,
+CSA grade:
+santé et la sécurité du travail
+afin d'assurer la qualité du milieu de travail, de protéger
+IDusHEAVYOUTCnC
+Loi sur la
+la santé des travailleurs et d'assurer leur sécurité et leur
+ROBUSTE
+La Loi prévoit trois volets
+Integrité physique.
+idustrielle & ConstRuct
+Des mécanismes de participation des employeurs, des
+Blen qu'il soit destiné aux établissements, le RSST
+eriau des
+INSI type:
+1A
+travailleurs et de leurs associations respectives .
+préciseàlarticle 2 que certainsarticles s'appliquent
+FIBREGLASS
+ng Load
+La mise à la disposition des travailleurs de moyens et
+également
+aux
+chantiers
+de
+construction,
+CSA grade:
+300
+{3S
+de V'équipement de protection individuelle ou collective
+compte tenu des adaptations nécessaires.
+Jects &erc
+CSAansi OSh4
+lorsque €'est nécessaire, pour répondre
+à des besoins
+HEAVY DUTY
+DeCeou
+CSAAnS] 0s44
+particuliers, sans pour autant diminuer les efforts requis
+Normes
+IN DUSTRIAL & CONSTRUCTON
+Jelimodele
+pour éliminer à la source les dangers pour leur santé,
+Les
+normes sont   des
+documents   préparés,
+ROBUSTE
+6408
+leur sécurité et leur intégrité physique.
+approuvés   et   publiés
+par
+un
+organisme
+de
+NDUSTRIELLE & ConSTRUCn
+L'inspection des lieux de travail.
+normalisation
+reconnu.
+Elles
+établissent
+des
+Plusieurs  règlements viennent préciser les modalités
+regles ,
+des   exigences
+ou
+des   procédures
+qui
+type:
+1A
+d'application concernant la Loi; entre autres le Règlement
+proposent
+une démarche ordonnée relativement
+les pompes
+à béton et les mâts de distribution; le
+une activité particulière, à la conception dun produit, à
+sur
+Règlement
+sur  le programme
+de   prévention
+et
+plus
+des méthodes d'essais ou à des pratiques recommandées.
+précisément pour notre secteur; le Code de sécurité pour
+Au Canada, |'Association canadienne de normalisation;
+les travaux de construction et le Règlement sur la santé et
+mnieux connue sous le nom de Groupe CSA (fig. 1), est
+Fig
+Mention ce conformité à la norme CSA
+la sécurité du travail.
+Torganisme de normalisation le plus important.
+Une norme encourage |'adoption de meilleures pratiques.
+Code de sécurité pour les travaux
+Lorsqu'elle est citée dans un règlement,
+elle devient
+construction
+obligatoire et a force de loi en tout ou en partie selon la
+de
+(CSTC)
+reférence qui y est faite.
+Le Code de sécurité pour les travaux de construction
+s'applique
+aux
+chantiers de construction et ceux-ci doivent
+211-18
+être aménagés et entretenus de façon à assurer la sécurité
+du
+et des travailleurs et à offrir des conditions de
+propreté et de salubrité nécessaires.
+Le Code de sécurité énonce les responsabilités de chacun
+des intervenants sur un chantier de construction et prescrit
+La
+réglementation sert de base
+portatives
+les  mesures minimales nécessaires
+à la
+protection de la
+aux interventions en
+prévention.
+santé et de la sécurité des travailleurs.
+C'est le maître
+Si un
+n'est pas réglementé,
+d'œuvre qui est responsable den assurer l'application.
+on ne
+conclure
+ne
+Chercher dans le Code de sécurité
+atteinte à la santé et
+Dans les premières pages du Code de sécurité, vous trou-
+àla
+sécurité des travailleurs.
+verez la table des matières composée de onze sections
+abordent différents thèmes
+Par exemple, à la Section IIl Chantiers de construction, la
+sous-section 3.5 du Code de sécurité traite des échelles et
+des escabeaux.
+Une autre façon de consulter le Code de sécurité et
+d'obtenir   rapidement   V'information   requise
+est
+de
+se
+référer à V'index alphabétique; dans les dernières pages
+Module 2
+19
+18
+Chantiers : réglementation et encadrement
+ACIf
+Groupe
+CSA
+public
+Échelles
+aspect
+peut
+qu'il_
+peut _
+porter
+qui
+
+--- Page 13 ---
+Programme de prévention
+Exemple de TABLE DES MATIÈRES
+Intervenants sur un chantier
+2
+Lemployeur
+PROGRAMME DE PRÉVENTION
+Le programme de prévention est
+un outil de
+gestion
+de construction
+L'employeur est une personne qui, en vertu d'un contrat
+permettant
+prise
+en
+charge
+de
+la   prévention
+par
+Organisation de la prévention sur le chantier
+de travail ou dun contrat d'apprentissage, même sans
+F'employeur. Il s'agit
+d'un document écrit, accessible
+Plusieurs intervenants participent à l'application des lois et
+objectif d'éliminer
+Politique en santé et sécurité
+des règlements sur un chantier de construction.
+rémunération, utilise les services dun travailleur (LSST art 1).
+tous, incluant les travailleurs, qui a pour
+à la source même les dangers pour la santé, la sécurité et
+Organigramme du rôle et des responsabilités
+Les obligations générales de Yemployeur
+lintégrité physique de tous les intervenants.
+des intervenants
+Qui fait quoi ?
+Responsabilités du maître d'œuvre
+L'employeur   doit   prendre les mesures  nécessaires   pour
+V'organisation de la prévention nécessite la collaboration
+Il doit notamment contenir (LSST, at 59)
+Responsabilités des employeurs contractants
+protéger   la
+santé
+et
+assurer  la
+sécurité
+et  lintégrité
+Responsabilités des travailleurs
+des intervenants et
+partenaires suivants
+physique du travailleur. Il doit donc faire en sorte que, sur
+des programmes d'adaptation aux normes prescrites par
+des obligations
+1.Le maître dœuvre
+un chantier; le travail effectué se fasse de façon sécuritaire
+les règlements
+Conséquences du non-respect
+2.L'employeur
+(LSST at 51).
+des mesures de surveillance de la qualité du milieu de
+2. Projet
+3.Le comité de chantier
+Les principales obligations relativement à un chantier qui
+travail
+Description du projet
+4.L'agent de sécurité
+incombent à l'employeur se retrouvent à l'article 2.4.2 du
+les normes dhygiène et de sécurité spécifiques
+Croquis ou plan du projet
+CSTC .
+les modalités de mise en œuvre des autres règles relatives
+Plan de circulation du chantier
+5.Le travailleur
+à la SST
+Description des différentes phases
+6.La Commission des normes, de léquité, de la
+F'identification
+des
+moyens
+et  des   équipements
+de
+d'exécution des travaux
+santé et de la sécurité du travail (CNESST)
+protection individuelle qui, tout en étant conformes aux
+3
+Le comité de chantier
+règlements, sont les mieux adaptés pour répondre aux
+3. Risques et mesures préventives
+besoins des travailleurs
+Travaux à risque élevé
+Un comité de chantier doit être constitué sur tout chantier
+de
+formation
+et
+d'information
+en
+Matériaux et équipements utilisés sur le chantier
+Le maître dæuvre
+de construction où l'effectif compte 25 travailleurs ou
+destièeogçasames etcde securatic
+Fiches de données de sécurité (SIMDUT 2015)
+plus,
+à un moment quelconque des travaux (CSTC, at 25.1).
+Risques et mesures de prévention associés
+Le maître d'oeuvre, qu'il soit le propriétaire, une firme de
+Le comité de chantier est alors mis en place au début du
+Le programme de prévention doit être produit pour tous
+aux différentes tâches
+génie ou un entrepreneur général, lorsque l'un d'eux a le
+chantier: Il est sous la responsabilité du maître d'œuvre.
+les
+chantiers   de construction
+emploieront
+10
+tra-
+Protection collective
+contrôle de |'exécution de l'ensemble des travaux,
+a les
+vailleurs et plus. De plus, s'il est prévu que le chantier
+mêmes
+Le rôle du comité de chantier est de (CSTC, at 25.2.-3)
+Protection individuelle
+obligations qu'un employeur:
+atteindra 25 travailleurs à un moment donné des travaux;
+veiller à l'observation du Code de sécurité
+le bâtiment atteindra
+10 OOO m? de superficie
+ou
+Procédures spécifiques
+Les obligations générales du maître d'œuvre
+veiller à la coordination des mesures de sécurité
+lorsque le chantier présente un risque élevé d'accident;
+Espace clos
+Les principales obligations et responsabilités qui incombent
+prendre sur le chantier
+maître
+d'œuvre
+doit   également   transmettre
+son
+de prévention à la CNESST (LSST, art 198 et 199) .
+Cadenassage
+au maître d'œuvre sont les suivantes
+se réunir au moins toutes les deux semaines , et
+programme
+Travail à chaud
+Toutes les mesures pour la protection des travailleurs et
+tenir le procès-verbal des réunions
+Le programme
+de prévention
+doit   tenir compte
+de
+Tranchées et excavations
+du public, incluant
+F'évolution et des différentes étapes des travaux. Certains
+éléments sont généraux et d'autres spécifiques aux étapes
+Travaux à proximité de lignes électriques aériennes
+le programme de prévention (LSST at 198 à 203)
+des travaux.
+Plan de levage
+la protection contre les incendies (CSTC; sous-section 3.4)
+Travaux en présence de poussières de silice cristalline
+Lemployeur doit effectuer une analyse des dangers et des
+poussières d'amiante
+la procédure en cas d'urgence
+Fig . 2 Construction dun pont
+risques afin de prévoir les procédures de travail sécuritaire
+Travaux en présence de
+Fiches d'inspection (grue, plate-forme,
+Les obligations administratives
+Il doit
+également désigner les personnes qui appliqueront
+chariot élévateur; tenue des lieux)
+les avis d'ouverture et de fermeture de chantier
+les mesures préventives et à quelle fréquence un contrôle
+Enquête et analyse d'accident
+(CSTC; at 24.1,1)
+de ces mesures sera fait.
+5. Programme de formation et d'information
+les avis divers avant la mise en œuvre de certains
+travaux (CSTC, at 241-2)
+Session d'accueil
+Formations
+la gestion du comité de chantier  (CSTC, at 252) et
+I'encadrement des agents de sécurité (CSTC; at 25.4).
+Comités de chantier
+Pauses-sécurité
+L'aménagement et l'organisation du chantier
+Publications
+(CSTC, at 244)
+les installations à l'usage des travailleurs
+6. Procédure d'urgence
+l'installation électrique temporaire
+Liste des secouristes
+laccès au chantier; |utilisation des voies publiques
+Plan d'évacuation
+le contrôle de la circulation
+Trousses et matériel de premiers soins.
+la tenue des lieux.
+20
+Chantiers : réglementation et encadrement
+Module 2
+des
+qui
+que
+
+--- Page 14 ---
+Coelferooa
+9
+Lagent de sécurité
+5
+Le travailleur
+Aménagement
+du chantier
+Le travailleur est une personne qui exécute
+un travail
+ACTIVITÉ 2
+Rôle de l'agent de sécurité
+pour un employeur;
+en vertu dun contrat de travail ou
+Une fois la structure administrative mise en place (comité
+dun
+contrat
+d'apprentissage ,
+même
+non
+rémunéré
+de chantier; programme de prévention; avis àla CNESST) , le
+Fig 5 Rouloite Ce travailleurs
+Quel est le rôle de l'agent de sécurité ?
+La définition peut comprendre un étudiant dans les cas
+maître dœuvre et l'employeur ont différentes obligations
+Trouver la réponse dans le CSTC.
+déterminés par règlement.
+pour assurer |'organisation d'un chantier sécuritaire.
+On retrouve au Chapitre III, Section
+(art.
+9 à 49) de la
+Ces   obligations
+concernent   l'ensemble
+des   travailleurs
+LSST, les droits et obligations du travailleur.
+sur le chantier ainsi que la sécurité du public. Voici les
+principaux éléments que nous aborderons
+la sécurité
+du public, les installations pour les travailleurs, la tenue
+des lieux et les mesures d'urgence
+Ces directives de base
+CMESST
+s'appliquent
+à tous les chantiers_
+Fig 6 Coin d'hygiène
+6
+La
+La Commission de la santé et de la sécurité du travail
+Sécurité du public
+(CSST) a vu le jour en 1979, après |'entrée en vigueur de
+Les chantiers de construction et le public doivent souvent
+la Loi sur la santé et la sécurité du travail. En 2016, elle est
+cohabiter. Pour ce faire, le maître d'œuvre doit respecter
+Tenue des lieux
+devenue la Commission des normes, de l'équité, de la
+la sous-section 2.7 Sécurité du
+public du Code de sécurité.
+santé et de la sécurité du travail (CNESST) .
+Une bonne tenue des lieux dépend d'une bonne planifica -
+tion, dune coordination efficace et de la collaboration de
+La CNESST est l'organisme auquel le gouvernement du
+Installations pour les travailleurs
+tous les intervenants. Elle s'évalue par
+Québec a confié la promotion des droits et des obligations
+matière de travail. Elle en assure le respect auprès des
+Plusieurs articles sont présents dans le CSTC pour encadrer
+des passages libres (fig. 8)
+en
+québécois.
+le tout
+des rebuts évacués au fur et à mesure
+travailleurs et des employeurs
+L'employeur doit mettre à la disposition des travailleurs
+I'absence de flaques d'eau, de neige, de glace, d'huile
+Pour ce faire, la CNESST
+ou de graisse
+des fontaines ou de |'eau embouteillée avec une quan-
+favorise des relations de travail justes et équilibrées
+tité deau potable suffisante (CSTC; at 326-1).
+un
+éclairage adéquat (fig. 7)
+L'agent de sécurité est un cadre sous la responsabilité du
+assure |'implantation et le maintien de l'équité salariale
+un espace de travail suffisant
+maître d'œuvre; dont le rôle est de veiller exclusivement à
+L'employeur qui emploie au moins 10 travailleurs pen-
+vise la prise en charge de la santé et de la sécurité par
+dant au moins
+jours est tenu de leur fournir un local
+des garde-corps là où il y a risques de chute (ouvertures
+la sécurité.
+les milieux de travail, indemnise les victimes de lésions
+pour prendre les repas (fig. 5)
+Ce local ne peut servir
+dans les planchers et les périmètres)
+professionnelles et veille à leur réadaptation.
+d'espace d'entreposage pour les outils et doit donner
+un
+nivelé
+toutes les garanties de salubrité et être conforme aux
+des objets en saillie enlevés ou rabattus (clous, tuyaux,
+exigences du Code de sécurité (CSTC, art 329)
+acier d'armature, etc.)
+Fig; 4 Sécurisation Ces vcies
+de circulation Cu chantier
+bien aéré et bien éclairé
+Divers accidents peuvent être attribuables à une mauvaise
+chauffé à 21 C au minimum
+tenue des lieux
+les chutes (de hauteur ou de même niveau)
+constamment tenu propre
+F'électrisation et |'électrocution
+muni de crochets pour suspendre les vêtements
+les blessures causées par un contact accidentel avec un
+équipé de tables et de sièges en quantité suffisante
+objet (clous en saillie)
+pour le nombre de travailleurs qui vont y manger
+les chutes d'objets
+ou de matériaux (empilage de
+simultanément
+matériaux ou évacuation des rebuts)
+pourvu de récipients à couvercle pour les déchets.
+les incendies.
+Dès le début des travaux, une toilette doit être mise à
+la disposition des travailleurs. Si 25 travailleurs ou plus
+Mesures d'urgence
+occuperont simultanément le chantier;une toilette
+Quand
+une urgence survient,
+on doit tout mettre
+en
+chasse doit être mise à la disposition de ceux-ci. Si le
+œuvre pour maîtriser la situation et neutraliser le danger
+chantier ne comptera jamais plus de 24 travailleurs,
+(CSTC, at 242-F M) . Dans la majorité des cas, la rapidité de
+une toilette chimique peut être mise à leur disposition
+V'intervention minimise |'impact de l'accident et permet de
+(CSTC; art 3.2.7).
+sauvegarder l'intégrité physique des individus.
+Lemployeur doit mettre à la disposition des travailleurs
+La procédure en cas d'urgence permet de déterminer les
+Fig 3 Délimitation de |aire Ce travail
+qui manipulent des substances corrosives ou toxiques
+risques, de les analyser et de prévoir les ressources néces-
+des lavabos ou des douches leur permettant de se laver
+saires. La procédure
+en
+cas d'urgence doit également
+avec de |'eau propre ainsi que des serviettes de papier
+définir les responsabilités de chaque intervenant de même
+ou des linges de toilette individuels (CSTC, at 3.28) (fig. 6).
+que le matériel à utiliser.
+Module 2
+23
+22
+Chantiers : réglementation et encadrement
+sol
+
+--- Page 15 ---
+Voici   quelques exemples de situation nécessitant  une planification
+en
+cas
+Équipements de protection
+Outre les équipements de protection individuelle pouvant
+d'urgence : incendie; fuite de gaz, accident grave. Certaines situations de travail
+être requis, des mesures précises doivent être prises où
+à risque élevé commandent la planification d'un plan durgence particulier
+individuelle
+il y a danger de contact avec des pièces en mouvement
+sortie d'urgence ou récupération d'un travailleur dans un espace clos
+(CSTC, art 210.2). Pour éviter de se faire happer ou entraîner;
+récupération dun travailleur suspendu en hauteur dans son harnais de
+Dans le cadre de l'organisation et de la planification des
+les vêtements doivent être bien ajustés et les cheveux longs
+sécurité
+travaux sur un chantier; le maître d'œuvre doit prévoir
+doivent être attachés ou contenu dans un bonnet sous le
+Pour être efficace, une procédure d'urgence doit être suivie d'exercices de
+équipements
+de
+protection
+individuelle
+(EPI)
+qui
+casque de sécurité.
+Pour
+mêmes raisons et éviter les
+simulation. Ces derniers permettent d'apporter les correctifs nécessaires et de
+seront utilisés par les travailleurs
+Le casque de sécurité
+coincementslécrasements,  seuls les bracelets   médicaux
+vérifier le niveau de connaissances du personnel.  Toutes situations requérant
+et les chaussures de protection sont
+équipements de
+demeurant fixes au poignet sont autorisés. Les colliers, les
+la mise en branle dune procédure durgence doivent faire |'objet d'un rapport
+protection  individuelle obligatoires   pour l'ensemble des
+bagues et autres bracelets sont interdits.
+afin de prévenir qu'une telle situation ne se reproduise. Tous les employés sur
+travailleurs . Ces EPI seront présentés dans ce module.
+le chantier doivent savoir quoi faire en cas daccident; d'évacuation; d'incendie
+Les autres équipements de protection individuelle seront
+Protection de la tête
+ou de déversement.
+vus aux modules suivants
+Le port du casque de
+sécurité
+sur
+un
+chantier de
+Dans la planification
+d'une procédure d'urgence, le nombre de secouristes
+protection des yeux et du visage (Module 11)
+construction est obligatoire, mais plus encore,
+il remplit
+doit être suffisant, la liste des secouristes doit être affichée sur les lieux, les
+protection de l'ouïe (Module 4)
+un rôle vital
+diminuer la pression sur la boîte crânienne
+secouristes doivent être identifiés au moyen d'une croix sur leur casque qui
+et répartir la force de l'impact sur la plus grande surface
+(réservé exclusivement à
+protection des voies respiratoires (Module 11)
+possible: Les risques de lésions à la tête sont nombreux,
+est d'une couleur contrastante et autre que rouge
+la Croix Rouge et aux Forces armées) et la formation des secouristes doit être
+protection des mains (Module 11)
+ils peuvent provenir de la chute dun objet, dun impact
+Fig
+Éclairage du chantier
+donnée
+un
+organisme reconnu par la CNESST.
+protection du corps (Module 11)
+latéral , frontal ou arrière ou dun contact avec des objets
+par
+stationnaires tels que des tuyaux suspendus.
+De plus, des trousses de premiers soins, en nombre suffisant, doivent être
+protection contre les chutes (Module 14).
+Le Code de sécurité,
+à l'article 2.10.3 Protection de la tête,
+situées
+stipule que toute personne qui se trouve sur un chantier
+dans un endroit facile d'accès
+de construction doit porter un casque de sécurité homo-
+le plus près possible des lieux du travail
+Les équipements de protection
+logué selon la norme CSA 794.1-M1977   Industrial Protective
+à moins de cinq minutes des travailleurs (Règlement sur les normes minimales
+individuelle servent à limiter
+Headwear, de type 1, classe B.
+de premiers secours et premiers soins)
+les conséquences des accidents;
+Dans sa plus récente édition (2005), la norme CSA 794.1
+dans chaque véhicule de transport des travailleurs
+mais ils ne peuvent les empêcher.
+précise à l'article 5.2.2 que I'on doit porter un casque de
+Le contenu des trousses est réglementé. En plus du contenu minimal; pour Ia
+Ainsi, un casque de sécurité
+type Il, classe E dans les situations qui posent des risques de
+protection et l'usage des secouristes
+il est recommandé dy inclure des gants
+ne
+peut empêcher la chute
+chocs au sommet et aux côtés de la tête. Ces risques sont
+chirurgicaux et un masque de poche. Le maître d'œuvre doit s'assurer
+les
+dune
+brique; mais il fera
+généralement présents sur les chantiers de construction et
+trousses sont propres, complètes et en bon état.
+Il doit; à cet effet, organiser
+de démolition.
+des inspections et remplacer le matériel utilisé dans les plus brefs délais.
+dévier Yobjet et le travailleur
+s'en tirera, peut-être, avec
+Fig 8 Passages déblayés
+des conséquences moins
+graves.
+Fig . 10 Trousse de premiers soins
+Dès que l'intervention à la source et la protection collective
+North
+ne sont pas envisageables, le port
+dun équipement de
+MDE W Usa
+protection individuelle s'avère indispensable.
+CerT: Mod.
+74
+Ise Z28.1-2008
+TYPE   (lASS E
+15se
+Le port d'équipement de protection individuelle approprié
+Lrg
+est essentiel
+il doit être choisi en fonction du type de
+DAI
+risque et du niveau de protection requis .
+Il va sans dire
+tout équipement doit être conforme
+aux normes en vigueur.  Les travailleurs doivent recevoir
+Fig 12 Étiquette CSA pour casque de type |l, classe E
+une formation sur la façon dutiliser et d'ajuster les EPI. Ils
+doivent aussi savoir comment les entretenir; les ranger et
+connaître leurs limites
+Si /'EPI semble défectueux,
+doit
+être éliminé et remplacé
+5
+Fig 9 Équipe d' intervention spécialisée en espace clos
+Fig 11 Alarme sonore lors d'évacuation
+24
+Chantiers
+réglementation et encadrement
+Module 2
+25
+les
+les
+les
+que
+que
+

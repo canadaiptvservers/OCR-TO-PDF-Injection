@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.venv
+env/
+# Optional: keep tessdata ignored if you don't want to upload large models
+# tessdata/
